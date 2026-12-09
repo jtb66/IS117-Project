@@ -1,0 +1,80 @@
+<!doctype html>
+<!-- DEVELOPER: Jamon Bailey, IS117-001, Fall 2026 -->
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Projects · Jamon Bailey</title>
+    <link rel="stylesheet" href="styles/bootstrap.min.css">
+    <link rel="stylesheet" href="styles/main.css">
+    <script defer src="js/bootstrap.bundle.min.js"></script>
+</head>
+<body>
+<a class="visually-hidden-focusable skip-link" href="#main-content">Skip to content</a>
+<header class="site-header">
+    <nav class="navbar navbar-expand-md navbar-light" aria-label="Main navigation">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">Jamon Bailey</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#main-nav" aria-controls="main-nav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="main-nav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item dropdown project-menu d-flex flex-wrap align-items-center">
+                        <a class="nav-link active" href="projects.html" aria-current="page">Projects</a>
+                        <button class="btn nav-link dropdown-toggle dropdown-toggle-split" id="projects-menu"
+                            type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            <span class="visually-hidden">Open Projects submenu</span>
+                        </button>
+                        <ul class="dropdown-menu" aria-labelledby="projects-menu">
+                            <li><a class="dropdown-item" href="embedded-systems.html">Embedded Systems</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+</header>
+
+<main id="main-content" class="container page-content">
+    <h1 class="page-heading">Projects</h1>
+    <section class="detail-panel clearfix" aria-labelledby="chevron-heading">
+        <div class="d-flex align-items-center gap-2 mb-3">
+            <img src="images/chevron_logo_ren008.png" width="56" height="56" alt="">
+            <h2 id="chevron-heading" class="h3 mb-0">Chevron</h2>
+        </div>
+        <figure class="page-diagram float-md-end">
+            <img class="img-fluid rounded" src="images/memory-pool.png" width="840" height="480" alt="A simplified memory pool with fixed-size blocks marked as in use or available for reuse.">
+            <figcaption>A simplified view of how a pool can reuse blocks of memory.</figcaption>
+        </figure>
+        <p class="mb-md-0">Chevron is a C++20 library I’m developing for desktop application infrastructure. My work has included a memory pool and an atomic free list that tracks blocks of memory available for reuse. I’ve also worked on CMake presets for GCC, Clang, and MSVC so I can build the project with different toolchains.</p>
+    </section>
+
+    <section class="detail-panel mt-3" aria-labelledby="filesystem-heading">
+        <h2 id="filesystem-heading" class="h3">Cross-platform file system library</h2>
+        <p class="mb-0">I prototyped a C++ file system library that gives applications one interface for working with paths and files. I used native Windows APIs on Windows and shared POSIX code between Linux and macOS. One design question was how to handle path differences, including character encodings, behind that common interface.</p>
+    </section>
+
+    <section class="detail-panel mt-3" aria-labelledby="simplydt-heading">
+        <h2 id="simplydt-heading" class="h3">simplydt</h2>
+        <p class="mb-0">I worked on a C++ date and time library that separates calendar rules from how time is stored internally. For example, the Gregorian calendar handles converting a date to and from a Unix timestamp. A separate part of the library handles how that timestamp is represented, so each part has a clear job.</p>
+    </section>
+
+    <p class="mt-4 mb-0"><a href="embedded-systems.html">See my embedded systems work.</a></p>
+</main>
+
+<footer class="site-footer fixed-bottom">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-start align-items-md-center">
+        <p class="mb-0">&copy; 2026 Jamon Bailey</p>
+        <div class="footer-links">
+            <a href="contact.html#terms">Terms of Service</a>
+            <a href="contact.html#privacy">Privacy Statement</a>
+        </div>
+    </div>
+</footer>
+</body>
+</html>

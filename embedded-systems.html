@@ -1,0 +1,71 @@
+<!doctype html>
+<!-- DEVELOPER: Jamon Bailey, IS117-001, Fall 2026 -->
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Embedded Systems · Jamon Bailey</title>
+    <link rel="stylesheet" href="styles/bootstrap.min.css">
+    <link rel="stylesheet" href="styles/main.css">
+    <script defer src="js/bootstrap.bundle.min.js"></script>
+</head>
+<body>
+<a class="visually-hidden-focusable skip-link" href="#main-content">Skip to content</a>
+<header class="site-header">
+    <nav class="navbar navbar-expand-md navbar-light" aria-label="Main navigation">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">Jamon Bailey</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#main-nav" aria-controls="main-nav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="main-nav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item dropdown project-menu d-flex flex-wrap align-items-center">
+                        <a class="nav-link active" href="projects.html">Projects</a>
+                        <button class="btn nav-link dropdown-toggle dropdown-toggle-split" id="projects-menu"
+                            type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            <span class="visually-hidden">Open Projects submenu</span>
+                        </button>
+                        <ul class="dropdown-menu" aria-labelledby="projects-menu">
+                            <li><a class="dropdown-item active" href="embedded-systems.html" aria-current="page">Embedded Systems</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+</header>
+
+<main id="main-content" class="container page-content">
+    <h1 class="page-heading">Embedded Systems</h1>
+    <section class="detail-panel clearfix" aria-label="Hardware exploration">
+        <figure class="page-diagram float-md-end">
+            <img class="img-fluid rounded" src="images/gpio-output.png" width="840" height="480" alt="Firmware writes to a register, the RA4M1 GPIO peripheral applies the setting, and the output pin goes high or low.">
+            <figcaption>The path from a firmware register write to the state of an output pin.</figcaption>
+        </figure>
+        <p>I’ve experimented with the Arduino UNO R4 WiFi and Raspberry Pi boards. On the Arduino, I spent time learning how the Renesas RA4M1 uses registers to configure GPIO pins and control their output. That gave me a closer look at what happens when software interacts directly with hardware.</p>
+
+        <h2 class="h4 mt-4">What I explored on the Arduino</h2>
+        <ul class="mb-4">
+            <li>How the microcontroller sets a pin’s direction.</li>
+            <li>How a register write changes the state of an output pin.</li>
+        </ul>
+        <p class="mb-0"><a href="projects.html">Back to Projects</a></p>
+    </section>
+</main>
+
+<footer class="site-footer fixed-bottom">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-start align-items-md-center">
+        <p class="mb-0">&copy; 2026 Jamon Bailey</p>
+        <div class="footer-links">
+            <a href="contact.html#terms">Terms of Service</a>
+            <a href="contact.html#privacy">Privacy Statement</a>
+        </div>
+    </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,91 @@
+<!doctype html>
+<!-- DEVELOPER: Jamon Bailey, IS117-001, Fall 2026 -->
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Contact · Jamon Bailey</title>
+    <link rel="stylesheet" href="styles/bootstrap.min.css">
+    <link rel="stylesheet" href="styles/main.css">
+    <script defer src="js/bootstrap.bundle.min.js"></script>
+    <script defer src="js/contact.js"></script>
+</head>
+<body>
+<a class="visually-hidden-focusable skip-link" href="#main-content">Skip to content</a>
+<header class="site-header">
+    <nav class="navbar navbar-expand-md navbar-light" aria-label="Main navigation">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">Jamon Bailey</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#main-nav" aria-controls="main-nav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="main-nav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item dropdown project-menu d-flex flex-wrap align-items-center">
+                        <a class="nav-link" href="projects.html">Projects</a>
+                        <button class="btn nav-link dropdown-toggle dropdown-toggle-split" id="projects-menu"
+                            type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            <span class="visually-hidden">Open Projects submenu</span>
+                        </button>
+                        <ul class="dropdown-menu" aria-labelledby="projects-menu">
+                            <li><a class="dropdown-item" href="embedded-systems.html">Embedded Systems</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link active" href="contact.html" aria-current="page">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+</header>
+
+<main id="main-content" class="container page-content">
+    <div class="row justify-content-center">
+        <div class="col-lg-8">
+            <h1 class="page-heading">Contact</h1>
+            <p>If you’re hiring for a systems software or embedded firmware role, I’d like to hear what your team is working on. You can also reach out if you have a question about one of the projects on the site.</p>
+            <p><a href="https://github.com/jtb66" target="_blank" rel="noopener noreferrer">Find me on GitHub</a></p>
+
+            <form id="contact-form" class="detail-panel" method="post">
+                <p id="form-note" class="form-note">This form is a classroom demo. Entries stay in your browser.</p>
+                <div class="mb-3">
+                    <label class="form-label" for="contact-name">Name</label>
+                    <input class="form-control" id="contact-name" type="text" autocomplete="name" required>
+                </div>
+                <div class="mb-3">
+                    <label class="form-label" for="contact-email">Email</label>
+                    <input class="form-control" id="contact-email" type="email" autocomplete="email" required>
+                </div>
+                <div class="mb-3">
+                    <label class="form-label" for="contact-message">Message</label>
+                    <textarea class="form-control" id="contact-message" rows="5" required></textarea>
+                </div>
+                <button class="btn btn-primary" type="submit" aria-describedby="form-note">Submit</button>
+                <p id="form-feedback" class="form-feedback mb-0" role="status"></p>
+            </form>
+
+            <section class="mt-4" id="terms">
+                <h2 class="h5">Terms of Service</h2>
+                <p>This portfolio is a class project. It describes work in development and earlier prototypes, and the diagrams illustrate the ideas behind that work.</p>
+            </section>
+            <section class="mt-3" id="privacy">
+                <h2 class="h5">Privacy Statement</h2>
+                <p class="mb-0">The demo form does not save or send your entries.</p>
+            </section>
+        </div>
+    </div>
+</main>
+
+<footer class="site-footer fixed-bottom">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-start align-items-md-center">
+        <p class="mb-0">&copy; 2026 Jamon Bailey</p>
+        <div class="footer-links">
+            <a href="contact.html#terms">Terms of Service</a>
+            <a href="contact.html#privacy">Privacy Statement</a>
+        </div>
+    </div>
+</footer>
+</body>
+</html>
